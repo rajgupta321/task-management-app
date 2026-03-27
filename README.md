@@ -1,16 +1,69 @@
-# flodo_ai_task
+# 📱 Flodo AI Task Management App
 
-A new Flutter project.
+## 🚀 Track
 
-## Getting Started
+**Track B - Mobile Specialist**
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* ✅ Create, Read, Update, Delete (CRUD) tasks
+* 🔍 Search tasks by title
+* 🎯 Filter tasks by status (To-Do, In Progress, Done)
+* 🔗 Blocked task logic (dependent tasks appear greyed out)
+* 💾 Draft saving using SharedPreferences
+* ⏳ 2-second simulated API delay with loading state
+* 📦 Local data persistence using Hive
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🧠 Tech Stack
+
+* Flutter
+* Riverpod (State Management)
+* Hive (Local Database)
+* SharedPreferences (Draft Saving)
+
+---
+
+## ▶️ Run Project
+
+```bash
+flutter clean
+flutter pub get
+flutter run
+```
+
+---
+
+## 🎥 Demo Video
+
+👉 []
+
+---
+
+## 🤖 AI Usage
+
+* Used ChatGPT for:
+
+  * Architecture planning
+  * Debugging errors
+  * Improving UI/UX
+* Initially tried Isar DB but faced build issues, so migrated to Hive for stability and faster development
+
+---
+
+## 🎯 Highlight
+
+* Smooth UI with proper loading states
+* Disabled button during API delay to prevent multiple clicks
+* Clean and responsive layout
+* Proper state management using Riverpod
+* Real-world UX handling like draft saving and task dependencies
+
+---
+
+## 📌 Notes
+
+This project focuses on **quality over quantity**, ensuring a polished and production-like experience.
